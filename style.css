@@ -1,0 +1,133 @@
+/* Basic reset, so every browser starts the same */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth; /* smooth scroll when a menu link is clicked */
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  color: #243042;
+  background: #f5f7fa;
+}
+
+/* Navigation bar with a background color */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #14365d;
+  color: white;
+  padding: 15px 8%;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+nav ul {
+  display: flex;
+  gap: 10px;
+  list-style: none;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  transition: background 0.3s;
+}
+
+/* Hover effect on the menu links */
+nav a:hover {
+  background: #f2a93b;
+  color: #14365d;
+}
+
+section {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+/* Picture on the left, text on the right */
+.intro {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.intro img {
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  border: 6px solid white;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+  object-fit: cover;
+}
+
+h1, h2 {
+  color: #14365d;
+  margin-bottom: 10px;
+}
+
+p {
+  margin-bottom: 8px;
+}
+
+/* Project cards sit side by side */
+.cards {
+  display: flex;
+  gap: 20px;
+}
+
+.card {
+  flex: 1;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  border-top: 4px solid #f2a93b;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px); /* card moves up a little */
+}
+
+footer {
+  text-align: center;
+  background: #14365d;
+  color: white;
+  padding: 25px;
+}
+
+footer a {
+  color: #f2a93b;
+  margin: 0 10px;
+}
+
+/* Media query: this part works on small screens like phones */
+@media (max-width: 600px) {
+  nav,
+  .intro,
+  .cards {
+    flex-direction: column;
+  }
+
+  nav {
+    gap: 10px;
+  }
+
+  .intro {
+    text-align: center;
+    gap: 20px;
+  }
+}
